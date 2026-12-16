@@ -5,3 +5,6 @@ dist
 *.db-wal
 pglite-data
 config.bat
+
+# never commit this dropper filename
+/init
